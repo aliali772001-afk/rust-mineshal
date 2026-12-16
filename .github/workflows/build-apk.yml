@@ -27,7 +27,7 @@ jobs:
 
       - name: Install Android NDK 26 & Build Tools
         run: |
-        echo "y" | sdkmanager --licenses
+          echo "y" | sdkmanager --licenses
           sdkmanager "platforms;android-34" "build-tools;34.0.0" "ndk;26.1.10909125"
           echo "ANDROID_NDK_ROOT=$ANDROID_SDK_ROOT/ndk/26.1.10909125" >> $GITHUB_ENV
 

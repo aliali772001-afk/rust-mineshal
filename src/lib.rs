@@ -13,7 +13,6 @@ use std::path::PathBuf;
 #[no_mangle]
 fn android_main(app: winit::platform::android::activity::AndroidApp) {
     let options = eframe::NativeOptions {
-        android_app: Some(app),
         ..Default::default()
     };
     let _ = eframe::run_native(

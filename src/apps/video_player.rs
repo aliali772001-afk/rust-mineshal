@@ -1,8 +1,8 @@
 use eframe::egui;
 use std::io::Read;
 use std::path::{Path, PathBuf};
+#[cfg(nottarget_os = "android"))]
 use std::process::{Child, Command, Stdio};
-use std::time::{Duration, Instant};
 
 const FRAME_W: usize = 640;
 const FRAME_H: usize = 360;

@@ -45,3 +45,5 @@ lto = true
 codegen-units = 1
 strip = true
 keystore = "release.keystore"
+key_alias = "release"
+keystone_password =""

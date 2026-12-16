@@ -46,6 +46,6 @@ codegen-units = 1
 strip = true
 
 [package.metadata.android.signing.release]
-keystore = "release.keystore"
+path = "release.keystore"
 key_alias = "release"
 keystone_password =""
